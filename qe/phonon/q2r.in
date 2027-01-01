@@ -1,0 +1,7 @@
+&input
+  zasr = 'simple'
+  fildyn = 'Te2S.dyn'
+  flfrc = 'Te2S.fc'
+  !loto_2d = .true.
+/
+

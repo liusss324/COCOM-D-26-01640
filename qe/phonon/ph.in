@@ -1,0 +1,12 @@
+&inputph
+   prefix   = 'Te2S'
+   outdir   = './'
+   epsil    = .true.
+   ldisp    = .true.
+   fildyn   = 'Te2S.dyn'
+   fildvscf = 'dvscf'
+   tr2_ph   = 1.0d-19
+   nq1      = 12
+   nq2      = 12
+   nq3      = 1
+/

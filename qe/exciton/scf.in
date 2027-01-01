@@ -1,0 +1,57 @@
+&CONTROL
+  prefix = 'Te2S'
+  calculation = 'scf'   ! scf, relax, vc-relax, nscf, bands,
+  pseudo_dir = './' 
+  outdir = './' 
+  verbosity = 'high',
+  tprnfor = .true.
+  tstress = .true. 
+  forc_conv_thr = 1.0d-7
+  nstep = 100
+/
+
+&SYSTEM
+  ibrav = 0
+  nat = 3
+  ntyp = 2
+  ecutwfc = 100
+  !ecutrho = 500
+  assume_isolated ='2D'
+  occupations = 'smearing'
+  smearing = 'gauss'
+  degauss = 1d-4
+ /
+
+&ELECTRONS
+  diagonalization = 'david'
+  conv_thr = 1.0d-16
+  mixing_beta = 0.7d0
+/
+&IONS
+  ion_dynamics = 'damp'
+  
+/
+
+&CELL
+  cell_dynamics = 'bfgs'
+  cell_dofree = '2Dxy'
+  press_conv_thr = 0.1
+/
+
+ATOMIC_SPECIES
+ Te 127.6030  Te_std.upf
+ S  32.0600  S_std.upf
+
+CELL_PARAMETERS (angstrom)
+   4.036822463   0.000000000   0.000000000
+  -2.018411232   3.495990804   0.000000000
+   0.000000000   0.000000000  18.458010868
+
+ATOMIC_POSITIONS (crystal)
+Te               0.0000000000        0.0000000000        0.5116711803
+Te               0.3333333430        0.6666666870        0.4082052760
+S                0.6666666270        0.3333333130        0.5882659761
+
+K_POINTS {automatic}
+  12 12 1 0 0 0
+ 

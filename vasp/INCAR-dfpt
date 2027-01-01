@@ -1,0 +1,23 @@
+SYSTEM = Te2S
+ISTART = 0
+ENCUT = 520
+EDIFF = 1E-9
+NELM = 100
+NELMIN = 4
+#spinpolarization
+PREC   =  Accurate       
+ADDGRID= .TRUE.        
+KPAR = 16
+LDIPOL = T
+DIPOL = 0.5 0.5 0.5
+IDIPOL = 3 
+NSW = 1
+IBRION = 8
+ISIF = 3
+LEPSILON = T
+EDIFFG = -1e-3
+POTIM = 0.01
+ISMEAR = 0
+SIGMA = 0.01
+LORBIT = 11
+GGA = PE
